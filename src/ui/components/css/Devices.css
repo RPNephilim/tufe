@@ -1,0 +1,23 @@
+.devices-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+}
+.devices-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.devices-refresh-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.devices-list {
+    flex: 0 1 auto;  /* Only take up needed space */
+    overflow-y: auto;
+}

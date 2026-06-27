@@ -1,0 +1,15 @@
+.device-registration-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  gap: 16px;
+}
+
+.device-registration-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 300px;
+}
